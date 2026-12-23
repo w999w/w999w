@@ -21,9 +21,9 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,vue,js,python,mysql,redis,nginx,docker,linux&perline=10" alt="stack row 1" />
+<img src="https://skillicons.dev/icons?i=java,spring,vue,js,python,mysql,redis,nginx,docker,linux&perline=10&theme=light" alt="stack row 1" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,bash,md,kubernetes,elasticsearch,grafana,prometheus&perline=10" alt="stack row 2" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,bash,md,kubernetes,elasticsearch,grafana,prometheus&perline=10&theme=light" alt="stack row 2" />
 
 </div>
 
@@ -31,10 +31,10 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=w999w&show_icons=true&theme=tokyonight&hide_border=true&locale=cn&include_all_commits=true" alt="github stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=w999w&layout=compact&theme=tokyonight&hide_border=true&locale=cn" alt="top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=w999w&show_icons=true&theme=default&hide_border=true&bg_color=00000000&locale=cn&include_all_commits=true" alt="github stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=w999w&layout=compact&theme=default&hide_border=true&bg_color=00000000&locale=cn" alt="top languages" />
 
-<img src="https://streak-stats.demolab.com?user=w999w&theme=tokyonight&hide_border=true&locale=zh_Hans" alt="streak stats" />
+<img src="https://streak-stats.demolab.com?user=w999w&theme=default&hide_border=true&background=00000000&locale=zh_Hans" alt="streak stats" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/w999w/w999w/output/github-contribution-grid-snake-dark.svg" />
