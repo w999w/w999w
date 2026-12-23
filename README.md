@@ -30,17 +30,6 @@
 </div>
 
 
-### 🚀 我的项目
-
-<div align="center">
-
-<a href="https://github.com/w999w/MarketLite"><img src="https://github-readme-stats.vercel.app/api/pin/?username=w999w&repo=MarketLite&theme=default&hide_border=true&bg_color=00000000" alt="MarketLite" /></a>
-<a href="https://github.com/w999w/dsh-desktop-kit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=w999w&repo=dsh-desktop-kit&theme=default&hide_border=true&bg_color=00000000" alt="dsh-desktop-kit" /></a>
-
-<a href="https://github.com/w999w/n60pro-firmware"><img src="https://github-readme-stats.vercel.app/api/pin/?username=w999w&repo=n60pro-firmware&theme=default&hide_border=true&bg_color=00000000" alt="n60pro-firmware" /></a>
-<a href="https://github.com/w999w/rpa-toolbox"><img src="https://github-readme-stats.vercel.app/api/pin/?username=w999w&repo=rpa-toolbox&theme=default&hide_border=true&bg_color=00000000" alt="rpa-toolbox" /></a>
-
-</div>
 
 ### 💻 GitHub 数据
 
