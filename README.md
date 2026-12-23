@@ -31,7 +31,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=w999w&show_icons=true&theme=default&hide_border=true&bg_color=00000000&locale=cn&include_all_commits=true" alt="github stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=w999w&show_icons=true&theme=default&hide_border=true&bg_color=00000000&locale=cn" alt="github stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=w999w&layout=compact&theme=default&hide_border=true&bg_color=00000000&locale=cn" alt="top languages" />
 
 <img src="https://streak-stats.demolab.com?user=w999w&theme=default&hide_border=true&background=00000000&locale=zh_Hans" alt="streak stats" />
