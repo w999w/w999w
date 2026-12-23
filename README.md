@@ -5,6 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=Hi+there!+I%27m+w999w+%F0%9F%91%8B;Java+%2F+Spring+Boot+%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91;AI+Agent+%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E7%8E%A9%E5%AE%B6;%E8%87%AA%E6%89%98%E7%AE%A1+%C2%B7+Docker+%C2%B7+Linux" alt="typing" />
 
 <a href="mailto:9385999@gmail.com"><img src="https://img.shields.io/badge/Gmail-9385999%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<img src="https://img.shields.io/github/stars/w999w?style=flat-square&logo=github&label=Stars&color=7AA2F7" alt="stars" />
+<img src="https://img.shields.io/github/followers/w999w?style=flat-square&logo=github&label=Followers&color=BB9AF7" alt="followers" />
 <img src="https://komarev.com/ghpvc/?username=w999w&label=Profile%20views&style=flat-square&color=7AA2F7" alt="profile views" />
 
 </div>
@@ -24,6 +26,19 @@
 <img src="https://skillicons.dev/icons?i=java,spring,vue,js,python,mysql,redis,nginx,docker,linux&perline=10&theme=light" alt="stack row 1" />
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,bash,md,kubernetes,elasticsearch,grafana,prometheus&perline=10&theme=light" alt="stack row 2" />
+
+</div>
+
+
+### 🚀 我的项目
+
+<div align="center">
+
+<a href="https://github.com/w999w/MarketLite"><img src="https://github-readme-stats.vercel.app/api/pin/?username=w999w&repo=MarketLite&theme=default&hide_border=true&bg_color=00000000" alt="MarketLite" /></a>
+<a href="https://github.com/w999w/dsh-desktop-kit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=w999w&repo=dsh-desktop-kit&theme=default&hide_border=true&bg_color=00000000" alt="dsh-desktop-kit" /></a>
+
+<a href="https://github.com/w999w/n60pro-firmware"><img src="https://github-readme-stats.vercel.app/api/pin/?username=w999w&repo=n60pro-firmware&theme=default&hide_border=true&bg_color=00000000" alt="n60pro-firmware" /></a>
+<a href="https://github.com/w999w/rpa-toolbox"><img src="https://github-readme-stats.vercel.app/api/pin/?username=w999w&repo=rpa-toolbox&theme=default&hide_border=true&bg_color=00000000" alt="rpa-toolbox" /></a>
 
 </div>
 
