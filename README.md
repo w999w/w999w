@@ -11,6 +11,8 @@
 
 </div>
 
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,50:BB9AF7,100:F7768E&height=3&width=1000" width="100%" alt="divider" /></div>
+
 ### 👋 关于我
 
 - 🔭 软件工程师，主力 **Java / Spring Boot** 后端，也写 Vue 和 Python
@@ -18,6 +20,8 @@
 - 🖥️ 自托管爱好者：Oracle Cloud + Docker + 1Panel + Cloudflare
 - 🌱 正在学一切感兴趣的东西
 - 💬 欢迎聊 Java、自动化和自托管
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,50:BB9AF7,100:F7768E&height=3&width=1000" width="100%" alt="divider" /></div>
 
 ### 🧰 技术栈
 
@@ -30,6 +34,8 @@
 </div>
 
 
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,50:BB9AF7,100:F7768E&height=3&width=1000" width="100%" alt="divider" /></div>
 
 ### 💻 GitHub 数据
 
@@ -45,6 +51,13 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/w999w/w999w/output/github-contribution-grid-snake.svg" />
   <img alt="contribution snake" src="https://raw.githubusercontent.com/w999w/w999w/output/github-contribution-grid-snake.svg" />
 </picture>
+
+</div>
+
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="quote" />
 
 </div>
 
