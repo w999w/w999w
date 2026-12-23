@@ -1,40 +1,51 @@
-**Welcome! the**
-![](https://count.getloli.com/get/@:w999w?theme=gelbooru)
-**visitor.**
-
-
-### Hi there 👋,I'm w999w.
-
-- 🔭 I’m currently working on something cool.
-- 🌱 I’m currently learning Everything I like.
-- 💬 Ask me about anything related to Java.
-- 📫 How to reach me: 9385999@gmail.com
-
-
-
-### 🧰 语言工具
-
-<a href="https://github.com" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/> </a><a href="https://apple.com" target="_blank"> <img src="https://raw.githubusercontent.com/eryajf/tu/main/img/image_20221012_094215.png" alt="macbookpro" width="43" height="43"/> </a><a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a><a href="https://www.markdownguide.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" alt="Markdown" width="40" height="40"/> </a><a href="https://www.centos.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/centos/centos-original.svg" alt="centos" width="40" height="40"/> </a><a href="https://www.vim.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" alt="Vim" width="40" height="40"/> </a><a href="https://github.com/golang/go" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="golang" width="40" height="40"/> </a><a href="https://cn.vuejs.org/index.html" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue" width="40" height="40"/> </a> <a href="https://groovy-lang.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/groovy/groovy-original.svg" alt="Groovy" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a><a href="https://www.nginx.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a><a href="https://apifox.cn" target="_blank"> <img src="https://apifox.com/favicon.ico" alt="apifox" width="40" height="40"/> </a><a href="https://typora.io" target="_blank"> <img src="https://typora.io/img/favicon-64.png" alt="typora" width="40" height="40"/> </a><a href="https://code.visualstudio.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/> </a><a href="https://obsidian.md/" target="_blank"> <img src="https://obsidian.md/favicon.ico" alt="Obsidian" width="40" height="40"/> </a><a href="https://www.jianguoyun.com/" target="_blank"> <img src="https://www.jianguoyun.com/favicon.ico" alt="坚果云" width="40" height="40"/> </a> <a href="https://u.tools" target="_blank"> <img src="https://res.u-tools.cn/website5/assets/favicon.png" alt="Utools" width="40" height="40"/> </a><a href="https://www.sonatype.com/" target="_blank"> <img src="https://www.sonatype.com/hubfs/2019%20Product%20logo/Product%20Logo%20SVGs/NexusRepo_Icon.svg" alt="Nexus" width="40" height="40"/> </a><a href="https://www.ansible.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" alt="Ansible" width="40" height="40"/> </a><a href="https://prometheus.io/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" alt="Prometheus" width="40" height="40"/> </a> <a href="https://github.com/ripperhe/Bob" target="_blank"> <img src="https://camo.githubusercontent.com/dad56c94dcbad9af3ad577f5264ee0969ea55b7dd265c02e9f03d62ddfc07e43/68747470733a2f2f63646e2e72697070657268652e636f6d2f6f73732f6d61737465722f323031392f313232322f626f622d6c6f676f2e706e67" alt="Bob" width="40" height="40"/> </a><a href="https://www.google.com/chrome/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" alt="chrome" width="40" height="40"/> </a>
-
-
-### 💻 Stats
-
-<details open>
-<summary>点击展开 ...</summary>
-
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,50:BB9AF7,100:F7768E&height=190&section=header&text=%E5%A4%9C%E6%A0%A9%20%C2%B7%20w999w&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Java%20%2F%20AI%20Agent%20%2F%20%E8%87%AA%E6%89%98%E7%AE%A1&descAlignY=58&descSize=18" width="100%" alt="header" />
 
-[![w999w's github stats](https://github-readme-stats-git-masterorgs-github-readme-stats-team.vercel.app/api?username=w999w&include_orgs=true&hide_title=false&hide_border=true&show_icons=true&include_all_commits=true&line_height=20&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=cn)](https://github-readme-stats-git-masterorgs-github-readme-stats-team.vercel.app/api?username=w999w&include_orgs=true&hide_title=false&hide_border=true&show_icons=true&include_all_commits=true&line_height=20&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=cn)[![主要使用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=w999w&hide_title=false&hide=c&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=cn)](https://github-readme-stats.vercel.app/api/top-langs/?username=w999w&hide_title=false&hide=c&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=cn)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=Hi+there!+I%27m+w999w+%F0%9F%91%8B;Java+%2F+Spring+Boot+%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91;AI+Agent+%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E7%8E%A9%E5%AE%B6;%E8%87%AA%E6%89%98%E7%AE%A1+%C2%B7+Docker+%C2%B7+Linux" alt="typing" />
 
-<!-- [![profile](https://github-profile-trophy.vercel.app/?username=eryajf&theme=algolia&column=8)](https://github-profile-trophy.vercel.app/?username=eryajf&theme=algolia&column=8) -->
-
-![snake](https://raw.githubusercontent.com/w999w/w999w/output/github-contribution-grid-snake.svg)
-
+<a href="mailto:9385999@gmail.com"><img src="https://img.shields.io/badge/Gmail-9385999%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<img src="https://komarev.com/ghpvc/?username=w999w&label=Profile%20views&style=flat-square&color=7AA2F7" alt="profile views" />
 
 </div>
 
-</details>
+### 👋 关于我
 
+- 🔭 软件工程师，主力 **Java / Spring Boot** 后端，也写 Vue 和 Python
+- 🤖 长期折腾 **AI Agent 与自动化**：让 AI 真正动手干活，而不只是聊天
+- 🖥️ 自托管爱好者：Oracle Cloud + Docker + 1Panel + Cloudflare
+- 🌱 正在学一切感兴趣的东西
+- 💬 欢迎聊 Java、自动化和自托管
 
+### 🧰 技术栈
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,vue,js,python,mysql,redis,nginx,docker,linux&perline=10" alt="stack row 1" />
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,bash,md,kubernetes,elasticsearch,grafana,prometheus&perline=10" alt="stack row 2" />
+
+</div>
+
+### 💻 GitHub 数据
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=w999w&show_icons=true&theme=tokyonight&hide_border=true&locale=cn&include_all_commits=true" alt="github stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=w999w&layout=compact&theme=tokyonight&hide_border=true&locale=cn" alt="top languages" />
+
+<img src="https://streak-stats.demolab.com?user=w999w&theme=tokyonight&hide_border=true&locale=zh_Hans" alt="streak stats" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/w999w/w999w/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/w999w/w999w/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/w999w/w999w/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7768E,50:BB9AF7,100:7AA2F7&height=90&section=footer" width="100%" alt="footer" />
+
+</div>
